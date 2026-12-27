@@ -1,0 +1,3 @@
+AAC=1; [ "$RUN_MODE" != swdl ] && [ -f /eso/hmi/lsd/aacursor/avvio.sh ] && { sh /eso/hmi/lsd/aacursor/avvio.sh </dev/null >/dev/null 2>&1; AAC=$?; } #AACURSOR
+[ "$AAC" = 7 ] && [ -f /eso/hmi/lsd/jars/AACursor.jar ] && BOOTCLASSPATH="$BOOTCLASSPATH:/eso/hmi/lsd/jars/AACursor.jar" #AACURSOR
+unset AAC #AACURSOR

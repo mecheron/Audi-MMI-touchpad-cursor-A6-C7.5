@@ -1,0 +1,82 @@
+###########################################################################################
+# Touchpad cursor for Android Auto: values and logs. Runs scripts from the card in SD1.
+###########################################################################################
+screen TouchCursor Main
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "Touchpad cursor for Android Auto"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/mostra.sh"
+    label   "1. Show the current values"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/velocita_su.sh"
+    label   "2. Ring faster"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/velocita_giu.sh"
+    label   "3. Ring slower"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/zoom_su.sh"
+    label   "4. Zoom stronger"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/zoom_giu.sh"
+    label   "5. Zoom weaker"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/log.sh"
+    label   "6. Save logs to the SD card"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/normali.sh"
+    label   "7. Back to normal values"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/tasti.sh"
+    label   "8. Keys around the knob: change"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/inizio.sh"
+    label   "9. Ring when Android Auto opens: yes or no"
+
+###########################################################################################
+screen CursorTiming TouchCursor
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/doppio_su.sh"
+    label   "1. Double tap: more time"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/doppio_giu.sh"
+    label   "2. Double tap: less time"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/attesa_su.sh"
+    label   "3. Scroll: longer hold"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/attesa_giu.sh"
+    label   "4. Scroll: shorter hold"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/anello_su.sh"
+    label   "5. Ring visible for longer"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/anello_giu.sh"
+    label   "6. Ring visible for less"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/orizz_su.sh"
+    label   "7. Sideways: faster"
+
+script
+    value   sys 1 0x0100 "/fs/sda0/AACursorMEC/menu/orizz_giu.sh"
+    label   "8. Sideways: slower"
+
+###########################################################################################

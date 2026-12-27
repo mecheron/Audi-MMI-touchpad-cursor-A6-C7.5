@@ -1,0 +1,2 @@
+While this file is on the card in SD1, the car loads the cursor at start-up.
+Without the card, or without this file, the interface starts as stock.

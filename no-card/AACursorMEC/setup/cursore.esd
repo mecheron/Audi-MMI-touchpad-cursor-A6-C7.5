@@ -1,0 +1,103 @@
+###########################################################################################
+# Touchpad cursor for Android Auto: values and logs. Runs scripts from the unit, no card needed.
+###########################################################################################
+screen TouchCursor Main
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "Touchpad cursor for Android Auto"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/mostra.sh"
+    label   "1. Show the current values"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/velocita_su.sh"
+    label   "2. Ring faster"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/velocita_giu.sh"
+    label   "3. Ring slower"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/zoom_su.sh"
+    label   "4. Zoom stronger"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/zoom_giu.sh"
+    label   "5. Zoom weaker"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/log.sh"
+    label   "6. Save logs to the SD card"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/normali.sh"
+    label   "7. Back to normal values"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/tasti.sh"
+    label   "8. Keys around the knob: change"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/inizio.sh"
+    label   "9. Ring when Android Auto opens: yes or no"
+
+###########################################################################################
+screen CursorTiming TouchCursor
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/doppio_su.sh"
+    label   "1. Double tap: more time"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/doppio_giu.sh"
+    label   "2. Double tap: less time"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/attesa_su.sh"
+    label   "3. Scroll: longer hold"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/attesa_giu.sh"
+    label   "4. Scroll: shorter hold"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/anello_su.sh"
+    label   "5. Ring visible for longer"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/anello_giu.sh"
+    label   "6. Ring visible for less"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/orizz_su.sh"
+    label   "7. Sideways: faster"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/orizz_giu.sh"
+    label   "8. Sideways: slower"
+
+###########################################################################################
+screen CursorManage TouchCursor
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/stato.sh"
+    label   "1. Status"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/spegni.sh"
+    label   "2. Switch the cursor off"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/accendi.sh"
+    label   "3. Switch the cursor on again"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/rimuovi.sh"
+    label   "4. Remove completely"
+
+script
+    value   sys 1 0x0100 "/mnt/app/eso/hmi/lsd/aacursor/aggiorna.sh"
+    label   "5. Install or update from the card"

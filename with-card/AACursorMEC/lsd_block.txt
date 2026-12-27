@@ -1,0 +1,3 @@
+[ "$RUN_MODE" = swdl ] || for t in 1 2 3 4 5; do [ -d /fs/sda0 ] && break; sleep 1; done #AACURSOR
+AAC=no; [ "$RUN_MODE" != swdl ] && [ -f /fs/sda0/AACursorMEC/ATTIVO.txt ] && [ -f /eso/hmi/lsd/jars/AACursor.jar ] && AAC=si #AACURSOR
+[ $AAC = si ] && BOOTCLASSPATH="$BOOTCLASSPATH:/eso/hmi/lsd/jars/AACursor.jar" #AACURSOR

@@ -1,0 +1,8 @@
+FileName = "finalScript.sh"
+FileSize = "1341"
+CheckSum = "57def6fe3f957b95fb4b8b5663e42648371d2a57"
+
+FileName = "update_run.sh"
+FileSize = "1016"
+CheckSum = "482daeec5672df194c515c0ffe9479db1f00c357"
+
